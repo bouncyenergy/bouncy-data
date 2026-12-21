@@ -199,12 +199,12 @@
     .kpi dd { font-size: 24px; }
   }
   /* Toppmeny: logga och tillbaka-knapp (samma som på tools.bouncyenergy.com) */
-  .sitebar { position: sticky; top: 0; z-index: 50; background: var(--paper); }
+  .sitebar { position: sticky; top: 0; z-index: 50; background: var(--ink); }
   .sitebar-in { max-width: 1080px; margin: 0 auto; padding: 0 20px; height: var(--bar-h); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .sitebar .logo { display: block; line-height: 0; }
   .sitebar .logo img { display: block; height: 38px; width: auto; }
-  .sitebar .back { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); text-decoration: none; font: 600 14px/1.2 var(--font-body); background: var(--card); }
-  .sitebar .back:hover { border-color: var(--accent); color: var(--accent); }
+  .sitebar .back { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border: 1px solid #3a4b5a; border-radius: 10px; color: #fff; text-decoration: none; font: 600 14px/1.2 var(--font-body); background: transparent; }
+  .sitebar .back:hover { border-color: var(--accent); color: #fff; }
   .sitebar .back .short { display: none; }
   @media (max-width: 520px) { :root { --bar-h: 56px; } .sitebar .logo img { height: 32px; } .sitebar .back .long { display: none; } .sitebar .back .short { display: inline; } }
   .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; background: var(--accent); color: #fff !important; font: 600 15px/1.2 var(--font-body); text-decoration: none; border: 1px solid var(--accent); }
