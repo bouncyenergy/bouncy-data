@@ -217,6 +217,12 @@
   .cta .btn.ghost:hover { background: rgba(255,255,255,.1); }
   .cta .clogo { display: block; height: 40px; width: auto; margin: 0 0 16px; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.xnav{background:#fff;border-bottom:1px solid #dfe3e6}
+.xnav-in{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap}
+.xnav a{display:inline-block;padding:11px 14px;font:600 14px/1.2 Inter,system-ui,sans-serif;color:#14202B;text-decoration:none;border-bottom:3px solid transparent}
+.xnav a:hover{color:#D3165A}
+.xnav a[aria-current="page"]{border-bottom-color:#D3165A}
+.xnav .home{color:#5b6770;font-weight:500;margin-right:10px}
 </style>
 </head>
 <body>
@@ -226,6 +232,7 @@
     <div style="display:flex;align-items:center;gap:8px"><a class="back" href="https://tools.bouncyenergy.com/">Site studies</a><a class="back" href="https://bouncyenergy.com/"><span aria-hidden="true">&larr;</span> <span class="long">Back to bouncyenergy.com</span><span class="short">Back</span></a></div>
   </div>
 </header>
+<nav class="xnav" aria-label="Market insights"><div class="xnav-in"><a class="home" href="https://bouncyenergy.com/">&larr; bouncyenergy.com</a><a href="https://bouncyenergy.github.io/bouncy-data/" aria-current="page">Electricity market</a><a href="https://bouncyenergy.github.io/storage-index/">BESS revenue index</a><a href="https://bouncyenergy.github.io/ancillary-services/">Balancing markets Sweden</a></div></nav>
 <div class="wrap">
   <h1>Swedish electricity market</h1>
   <p class="lede">Prices, volatility and solar capture rates for the four Swedish bidding zones, with Finland, Denmark and Germany as comparison. Updated every night from ENTSO-E.</p>
